@@ -1,0 +1,532 @@
+fileFormatVersion: 2
+guid: b041995011e61ad4a8ae71d88921b8c9
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 1
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 0
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 600
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 78af79fdf6ad0cd4198ab738a1476b2e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  multiSpriteImportData: []
+  layeredSpriteImportData:
+  - name: wingfront Merged
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 1152
+      height: 1270
+    spriteID: 08b2e3b446ee7494780cfc7cd9ba3498
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 314, y: 1035}
+  - name: wingfront2 Merged
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1164
+      y: 4
+      width: 1259
+      height: 855
+    spriteID: 188f50ee0f276e04284c7dd889673ea6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1164, y: 4}
+    spritePosition: {x: 207, y: 1035}
+  - name: wingfront3 Merged
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 2350
+      width: 1117
+      height: 995
+    spriteID: bbda3a67c2af9f641b788e6401d5edb4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 2350}
+    spritePosition: {x: 470, y: 4}
+  - name: head Merged
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 3353
+      width: 548
+      height: 372
+    spriteID: 5f4da60c38c81dd4e95490c39b1761d7
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 3353}
+    spritePosition: {x: 1462, y: 773}
+  - name: torso3 Merged
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 2431
+      y: 4
+      width: 1380
+      height: 472
+    spriteID: ffedf65171232c04e87fe6c3d2667bfe
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 2431, y: 4}
+    spritePosition: {x: 356, y: 708}
+  - name: torso1 Merged
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 2587
+      y: 867
+      width: 1380
+      height: 472
+    spriteID: 08f991e1a334d3144b2e1d61dca1bb07
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 2587, y: 867}
+    spritePosition: {x: 356, y: 708}
+  - name: wingback3 Merged
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 1282
+      width: 1117
+      height: 1060
+    spriteID: f4fe716bbf869eb409101cef2474251d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 1282}
+    spritePosition: {x: 563, y: 12}
+  - name: Wingback2 Merged
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1839
+      y: 867
+      width: 740
+      height: 1063
+    spriteID: 06137b926be603542b15b651712d77a3
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1839, y: 867}
+    spritePosition: {x: 1006, y: 842}
+  - name: Wingback Merged
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 1164
+      y: 867
+      width: 667
+      height: 1430
+    spriteID: 46d1201c08e09dc42a0b12c47832ebd6
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 1164, y: 867}
+    spritePosition: {x: 809, y: 905}
+  - name: tail Merged
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 560
+      y: 3353
+      width: 458
+      height: 248
+    spriteID: 3b136d1d402ffdb42ada5173e3d37ee2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 560, y: 3353}
+    spritePosition: {x: 29, y: 893}
+  - name: foot Merged
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 3733
+      width: 299
+      height: 117
+    spriteID: 865dbb8f9f5febc40b9ea06ffade3f76
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 3733}
+    spritePosition: {x: 251, y: 886}
+  spriteImportData: []
+  rigSpriteImportData: []
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  characterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  platformSettings:
+  - name: DefaultTexturePlatform
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  - name: Standalone
+    overridden: 0
+    ignorePlatformSupport: 0
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    androidETC2FallbackOverride: 0
+  mosaicLayers: 1
+  characterMode: 1
+  documentPivot: {x: 0, y: 0}
+  documentAlignment: 7
+  importHiddenLayers: 0
+  layerMappingOption: 2
+  generatePhysicsShape: 0
+  paperDollMode: 0
+  keepDupilcateSpriteName: 1
+  generateTileAssets: 0
+  tilePaletteCellLayout: 0
+  tilePaletteHexagonLayout: 0
+  tilePaletteCellSize: {x: 1, y: 1, z: 0}
+  tilePaletteCellSizing: 0
+  transparencySortMode: 0
+  transparencySortAxis: {x: 0, y: 0, z: 1}
+  tileTemplate: {instanceID: 0}
+  padding: 4
+  spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
+  spriteCategoryList:
+    categories: []
+  spritePackingTag: 
+  resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: wingfront Merged
+    spriteName: wingfront Merged
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 08b2e3b446ee7494780cfc7cd9ba3498
+    layerID: 12
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: wingfront2 Merged
+    spriteName: wingfront2 Merged
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 188f50ee0f276e04284c7dd889673ea6
+    layerID: 11
+    mosaicPosition: {x: 1164, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: wingfront3 Merged
+    spriteName: wingfront3 Merged
+    isGroup: 0
+    parentIndex: -1
+    spriteID: bbda3a67c2af9f641b788e6401d5edb4
+    layerID: 10
+    mosaicPosition: {x: 4, y: 2350}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: head Merged
+    spriteName: head Merged
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 5f4da60c38c81dd4e95490c39b1761d7
+    layerID: 9
+    mosaicPosition: {x: 4, y: 3353}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: torso3 Merged
+    spriteName: torso3 Merged
+    isGroup: 0
+    parentIndex: -1
+    spriteID: ffedf65171232c04e87fe6c3d2667bfe
+    layerID: 8
+    mosaicPosition: {x: 2431, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: torso1 Merged
+    spriteName: torso1 Merged
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 08f991e1a334d3144b2e1d61dca1bb07
+    layerID: 7
+    mosaicPosition: {x: 2587, y: 867}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: wingback3 Merged
+    spriteName: wingback3 Merged
+    isGroup: 0
+    parentIndex: -1
+    spriteID: f4fe716bbf869eb409101cef2474251d
+    layerID: 6
+    mosaicPosition: {x: 4, y: 1282}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Wingback2 Merged
+    spriteName: Wingback2 Merged
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 06137b926be603542b15b651712d77a3
+    layerID: 5
+    mosaicPosition: {x: 1839, y: 867}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Wingback Merged
+    spriteName: Wingback Merged
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 46d1201c08e09dc42a0b12c47832ebd6
+    layerID: 4
+    mosaicPosition: {x: 1164, y: 867}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: tail Merged
+    spriteName: tail Merged
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 3b136d1d402ffdb42ada5173e3d37ee2
+    layerID: 3
+    mosaicPosition: {x: 560, y: 3353}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: foot Merged
+    spriteName: foot Merged
+    isGroup: 0
+    parentIndex: -1
+    spriteID: 865dbb8f9f5febc40b9ea06ffade3f76
+    layerID: 2
+    mosaicPosition: {x: 4, y: 3733}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  mosaicPSDLayers: []
+  rigPSDLayers: []
+  sharedRigPSDLayers: []
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  spriteSizeExpandChanged: 0
+  generateGOHierarchy: 0
+  textureAssetName: 
+  prefabAssetName: 
+  spriteLibAssetName: 
+  skeletonAssetName: 
+  secondarySpriteTextures: []

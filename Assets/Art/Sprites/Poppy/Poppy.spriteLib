@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Head
+    m_Hash: 130111906
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Open
+      m_Hash: 71445658
+      m_Sprite: {fileID: 901612757290880181, guid: 7e3d9f8e6cbaa6a42b6160619aa7550e, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 901612757290880181, guid: 7e3d9f8e6cbaa6a42b6160619aa7550e, type: 3}
+    - m_Name: Blink
+      m_Hash: 872004313
+      m_Sprite: {fileID: -1069874991399394033, guid: 631378cfc871a8f478e7877e2e799d64, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1069874991399394033, guid: 631378cfc871a8f478e7877e2e799d64, type: 3}
+    - m_Name: Blink Merged
+      m_Hash: 985888156
+      m_Sprite: {fileID: -1069874991399394033, guid: 631378cfc871a8f478e7877e2e799d64, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -1069874991399394033, guid: 631378cfc871a8f478e7877e2e799d64, type: 3}
+    - m_Name: MouthOpen
+      m_Hash: 582499768
+      m_Sprite: {fileID: -4747590788344354450, guid: 631378cfc871a8f478e7877e2e799d64, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4747590788344354450, guid: 631378cfc871a8f478e7877e2e799d64, type: 3}
+    - m_Name: MouthSlightlyOpen
+      m_Hash: 307507799
+      m_Sprite: {fileID: 5696118441083362152, guid: 631378cfc871a8f478e7877e2e799d64, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 5696118441083362152, guid: 631378cfc871a8f478e7877e2e799d64, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 5
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639132706443601505
+  m_Version: 1

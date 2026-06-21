@@ -1,0 +1,1441 @@
+﻿Folder PATH listing
+Volume serial number is EE66-F1DD
+C:.
+|   Animations.meta
+|   Art.meta
+|   Audio.meta
+|   DefaultVolumeProfile.asset
+|   DefaultVolumeProfile.asset.meta
+|   dog bed fix Merged.PNG
+|   dog bed fix Merged.PNG.meta
+|   ForwardDirtTrans 1.PNG
+|   ForwardDirtTrans 1.PNG.meta
+|   ForwardDirtTrans.PNG
+|   ForwardDirtTrans.PNG.meta
+|   InputSystem_Actions.inputactions
+|   InputSystem_Actions.inputactions.meta
+|   platform_normal.PNG
+|   platform_normal.PNG.meta
+|   Poppy_Final_Spriteable.png
+|   Poppy_Final_Spriteable.png.meta
+|   Prefabs.meta
+|   Scenes.meta
+|   Scripts.meta
+|   Settings.meta
+|   Shaders.meta
+|   staticcavesurface.PNG
+|   staticcavesurface.PNG.meta
+|   TextMesh Pro.meta
+|   Unity.VisualScripting.Generated.meta
+|   UniversalRenderPipelineGlobalSettings.asset
+|   UniversalRenderPipelineGlobalSettings.asset.meta
+|   washing_machines Merged.PNG
+|   washing_machines Merged.PNG.meta
+|   _Recovery.meta
+|   
++---Animations
+|       PoppyBark.anim
+|       PoppyBark.anim.meta
+|       PoppyCrouch.anim
+|       PoppyCrouch.anim.meta
+|       PoppyDigging.anim
+|       PoppyDigging.anim.meta
+|       PoppyIdle.anim
+|       PoppyIdle.anim.meta
+|       PoppyMidJump.anim
+|       PoppyMidJump.anim.meta
+|       PoppySip.anim
+|       PoppySip.anim.meta
+|       PoppySniff.anim
+|       PoppySniff.anim.meta
+|       PoppyWalk.anim
+|       PoppyWalk.anim.meta
+|       
++---Art
+|   |   Backgrounds.meta
+|   |   Images.meta
+|   |   Sprites.meta
+|   |   Tilemaps.meta
+|   |   UIAndButtons.meta
+|   |   
+|   +---Backgrounds
+|   |   |   Parallax_Bg.meta
+|   |   |   poppy_main_menu_bg.png
+|   |   |   poppy_main_menu_bg.png.meta
+|   |   |   
+|   |   \---Parallax_Bg
+|   |       |   Hills.meta
+|   |       |   
+|   |       \---Hills
+|   |           |   1.PNG
+|   |           |   1.PNG.meta
+|   |           |   2.PNG
+|   |           |   2.PNG.meta
+|   |           |   3.PNG
+|   |           |   3.PNG.meta
+|   |           |   4.PNG
+|   |           |   4.PNG.meta
+|   |           |   5.PNG
+|   |           |   5.PNG.meta
+|   |           |   6.PNG
+|   |           |   6.PNG.meta
+|   |           |   7.PNG
+|   |           |   7.PNG.meta
+|   |           |   8.PNG
+|   |           |   8.PNG.meta
+|   |           |   Materials.meta
+|   |           |   
+|   |           \---Materials
+|   |                   1.mat
+|   |                   1.mat.meta
+|   |                   2.mat
+|   |                   2.mat.meta
+|   |                   3.mat
+|   |                   3.mat.meta
+|   |                   4.mat
+|   |                   4.mat.meta
+|   |                   5.mat
+|   |                   5.mat.meta
+|   |                   6.mat
+|   |                   6.mat.meta
+|   |                   7.mat
+|   |                   7.mat.meta
+|   |                   8.mat
+|   |                   8.mat.meta
+|   |                   
+|   +---Images
+|   |       MaryAndFamily.png
+|   |       MaryAndFamily.png.meta
+|   |       PoppyAndFamily2.png
+|   |       PoppyAndFamily2.png.meta
+|   |       PoppyAndFamilyCensored.png
+|   |       PoppyAndFamilyCensored.png.meta
+|   |       
+|   +---Sprites
+|   |   |   biscoit.PNG
+|   |   |   biscoit.PNG.meta
+|   |   |   fish_alive.PNG
+|   |   |   fish_alive.PNG.meta
+|   |   |   fish_dead.PNG
+|   |   |   fish_dead.PNG.meta
+|   |   |   Materials.meta
+|   |   |   NPC.meta
+|   |   |   Poppy.meta
+|   |   |   
+|   |   +---Materials
+|   |   |       fish_sprite.mat
+|   |   |       fish_sprite.mat.meta
+|   |   |       
+|   |   +---NPC
+|   |   |       Mariana_Spriteable.psb
+|   |   |       Mariana_Spriteable.psb.meta
+|   |   |       seagull_spritable.psb
+|   |   |       seagull_spritable.psb.meta
+|   |   |       
+|   |   \---Poppy
+|   |           DoubleJumpPrefab.prefab
+|   |           DoubleJumpPrefab.prefab.meta
+|   |           NoFriction.physicsMaterial2D
+|   |           NoFriction.physicsMaterial2D.meta
+|   |           Poppy.spriteLib
+|   |           Poppy.spriteLib.meta
+|   |           Poppy_Final_Spriteable.controller
+|   |           Poppy_Final_Spriteable.controller.meta
+|   |           Poppy_Final_Spriteable.png
+|   |           Poppy_Final_Spriteable.png.meta
+|   |           Poppy_Final_Spriteable.psb
+|   |           Poppy_Final_Spriteable.psb.meta
+|   |           Poppy_Final_Spriteable_HeadStates.psb
+|   |           Poppy_Final_Spriteable_HeadStates.psb.meta
+|   |           
+|   +---Tilemaps
+|   |   |   Caves.meta
+|   |   |   Clouds.meta
+|   |   |   Hills.meta
+|   |   |   House.meta
+|   |   |   
+|   |   +---Caves
+|   |   +---Clouds
+|   |   +---Hills
+|   |   |   |   bush Merged.PNG
+|   |   |   |   bush Merged.PNG.meta
+|   |   |   |   casota Merged.PNG
+|   |   |   |   casota Merged.PNG.meta
+|   |   |   |   ForwardDirtTrans.PNG
+|   |   |   |   ForwardDirtTrans.PNG.meta
+|   |   |   |   grass-single Merged.PNG
+|   |   |   |   grass-single Merged.PNG.meta
+|   |   |   |   Group 131 Merged.PNG
+|   |   |   |   Group 131 Merged.PNG.meta
+|   |   |   |   Group 137 Merged.PNG
+|   |   |   |   Group 137 Merged.PNG.meta
+|   |   |   |   Group 142 Merged.PNG
+|   |   |   |   Group 142 Merged.PNG.meta
+|   |   |   |   Group 149 Merged.PNG
+|   |   |   |   Group 149 Merged.PNG.meta
+|   |   |   |   Group 153 Merged.PNG
+|   |   |   |   Group 153 Merged.PNG.meta
+|   |   |   |   Group 44 Merged.PNG
+|   |   |   |   Group 44 Merged.PNG.meta
+|   |   |   |   Group 77 Merged.PNG
+|   |   |   |   Group 77 Merged.PNG.meta
+|   |   |   |   house Merged.PNG
+|   |   |   |   house Merged.PNG.meta
+|   |   |   |   Materials.meta
+|   |   |   |   molehole Merged.PNG
+|   |   |   |   molehole Merged.PNG.meta
+|   |   |   |   mushroom2 Merged.PNG
+|   |   |   |   mushroom2 Merged.PNG.meta
+|   |   |   |   mushroombunch Merged.PNG
+|   |   |   |   mushroombunch Merged.PNG.meta
+|   |   |   |   New Sprite Atlas.spriteatlasv2
+|   |   |   |   New Sprite Atlas.spriteatlasv2.meta
+|   |   |   |   New Tile Palette.prefab
+|   |   |   |   New Tile Palette.prefab.meta
+|   |   |   |   platform_broken.PNG
+|   |   |   |   platform_broken.PNG.meta
+|   |   |   |   platform_normal.PNG
+|   |   |   |   platform_normal.PNG.meta
+|   |   |   |   rock1 Merged.PNG
+|   |   |   |   rock1 Merged.PNG.meta
+|   |   |   |   rock2 Merged.PNG
+|   |   |   |   rock2 Merged.PNG.meta
+|   |   |   |   rockbunch Merged.PNG
+|   |   |   |   rockbunch Merged.PNG.meta
+|   |   |   |   ROPEBRIDGE Merged.PNG
+|   |   |   |   ROPEBRIDGE Merged.PNG.meta
+|   |   |   |   Square.prefab
+|   |   |   |   Square.prefab.meta
+|   |   |   |   staticcavesurface 1.PNG
+|   |   |   |   staticcavesurface 1.PNG.meta
+|   |   |   |   staticcavesurface.PNG
+|   |   |   |   staticcavesurface.PNG.meta
+|   |   |   |   TileSet_Hills_NotEditable.png
+|   |   |   |   TileSet_Hills_NotEditable.png.meta
+|   |   |   |   TileSet_Hills_NotEditable_0.asset
+|   |   |   |   TileSet_Hills_NotEditable_0.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_1.asset
+|   |   |   |   TileSet_Hills_NotEditable_1.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_10.asset
+|   |   |   |   TileSet_Hills_NotEditable_10.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_100.asset
+|   |   |   |   TileSet_Hills_NotEditable_100.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_101.asset
+|   |   |   |   TileSet_Hills_NotEditable_101.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_102.asset
+|   |   |   |   TileSet_Hills_NotEditable_102.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_103.asset
+|   |   |   |   TileSet_Hills_NotEditable_103.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_104.asset
+|   |   |   |   TileSet_Hills_NotEditable_104.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_105.asset
+|   |   |   |   TileSet_Hills_NotEditable_105.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_106.asset
+|   |   |   |   TileSet_Hills_NotEditable_106.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_107.asset
+|   |   |   |   TileSet_Hills_NotEditable_107.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_108.asset
+|   |   |   |   TileSet_Hills_NotEditable_108.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_109.asset
+|   |   |   |   TileSet_Hills_NotEditable_109.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_11.asset
+|   |   |   |   TileSet_Hills_NotEditable_11.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_110.asset
+|   |   |   |   TileSet_Hills_NotEditable_110.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_111.asset
+|   |   |   |   TileSet_Hills_NotEditable_111.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_112.asset
+|   |   |   |   TileSet_Hills_NotEditable_112.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_113.asset
+|   |   |   |   TileSet_Hills_NotEditable_113.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_114.asset
+|   |   |   |   TileSet_Hills_NotEditable_114.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_115.asset
+|   |   |   |   TileSet_Hills_NotEditable_115.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_116.asset
+|   |   |   |   TileSet_Hills_NotEditable_116.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_117.asset
+|   |   |   |   TileSet_Hills_NotEditable_117.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_118.asset
+|   |   |   |   TileSet_Hills_NotEditable_118.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_119.asset
+|   |   |   |   TileSet_Hills_NotEditable_119.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_12.asset
+|   |   |   |   TileSet_Hills_NotEditable_12.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_120.asset
+|   |   |   |   TileSet_Hills_NotEditable_120.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_121.asset
+|   |   |   |   TileSet_Hills_NotEditable_121.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_122.asset
+|   |   |   |   TileSet_Hills_NotEditable_122.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_123.asset
+|   |   |   |   TileSet_Hills_NotEditable_123.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_124.asset
+|   |   |   |   TileSet_Hills_NotEditable_124.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_125.asset
+|   |   |   |   TileSet_Hills_NotEditable_125.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_126.asset
+|   |   |   |   TileSet_Hills_NotEditable_126.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_127.asset
+|   |   |   |   TileSet_Hills_NotEditable_127.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_128.asset
+|   |   |   |   TileSet_Hills_NotEditable_128.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_129.asset
+|   |   |   |   TileSet_Hills_NotEditable_129.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_13.asset
+|   |   |   |   TileSet_Hills_NotEditable_13.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_130.asset
+|   |   |   |   TileSet_Hills_NotEditable_130.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_131.asset
+|   |   |   |   TileSet_Hills_NotEditable_131.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_132.asset
+|   |   |   |   TileSet_Hills_NotEditable_132.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_133.asset
+|   |   |   |   TileSet_Hills_NotEditable_133.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_134.asset
+|   |   |   |   TileSet_Hills_NotEditable_134.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_135.asset
+|   |   |   |   TileSet_Hills_NotEditable_135.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_136.asset
+|   |   |   |   TileSet_Hills_NotEditable_136.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_137.asset
+|   |   |   |   TileSet_Hills_NotEditable_137.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_138.asset
+|   |   |   |   TileSet_Hills_NotEditable_138.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_139.asset
+|   |   |   |   TileSet_Hills_NotEditable_139.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_14.asset
+|   |   |   |   TileSet_Hills_NotEditable_14.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_140.asset
+|   |   |   |   TileSet_Hills_NotEditable_140.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_141.asset
+|   |   |   |   TileSet_Hills_NotEditable_141.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_142.asset
+|   |   |   |   TileSet_Hills_NotEditable_142.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_143.asset
+|   |   |   |   TileSet_Hills_NotEditable_143.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_144.asset
+|   |   |   |   TileSet_Hills_NotEditable_144.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_145.asset
+|   |   |   |   TileSet_Hills_NotEditable_145.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_146.asset
+|   |   |   |   TileSet_Hills_NotEditable_146.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_147.asset
+|   |   |   |   TileSet_Hills_NotEditable_147.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_148.asset
+|   |   |   |   TileSet_Hills_NotEditable_148.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_149.asset
+|   |   |   |   TileSet_Hills_NotEditable_149.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_15.asset
+|   |   |   |   TileSet_Hills_NotEditable_15.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_150.asset
+|   |   |   |   TileSet_Hills_NotEditable_150.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_151.asset
+|   |   |   |   TileSet_Hills_NotEditable_151.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_152.asset
+|   |   |   |   TileSet_Hills_NotEditable_152.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_153.asset
+|   |   |   |   TileSet_Hills_NotEditable_153.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_154.asset
+|   |   |   |   TileSet_Hills_NotEditable_154.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_155.asset
+|   |   |   |   TileSet_Hills_NotEditable_155.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_156.asset
+|   |   |   |   TileSet_Hills_NotEditable_156.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_157.asset
+|   |   |   |   TileSet_Hills_NotEditable_157.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_158.asset
+|   |   |   |   TileSet_Hills_NotEditable_158.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_159.asset
+|   |   |   |   TileSet_Hills_NotEditable_159.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_16.asset
+|   |   |   |   TileSet_Hills_NotEditable_16.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_160.asset
+|   |   |   |   TileSet_Hills_NotEditable_160.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_161.asset
+|   |   |   |   TileSet_Hills_NotEditable_161.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_162.asset
+|   |   |   |   TileSet_Hills_NotEditable_162.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_163.asset
+|   |   |   |   TileSet_Hills_NotEditable_163.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_164.asset
+|   |   |   |   TileSet_Hills_NotEditable_164.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_165.asset
+|   |   |   |   TileSet_Hills_NotEditable_165.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_166.asset
+|   |   |   |   TileSet_Hills_NotEditable_166.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_167.asset
+|   |   |   |   TileSet_Hills_NotEditable_167.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_168.asset
+|   |   |   |   TileSet_Hills_NotEditable_168.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_169.asset
+|   |   |   |   TileSet_Hills_NotEditable_169.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_17.asset
+|   |   |   |   TileSet_Hills_NotEditable_17.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_170.asset
+|   |   |   |   TileSet_Hills_NotEditable_170.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_171.asset
+|   |   |   |   TileSet_Hills_NotEditable_171.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_172.asset
+|   |   |   |   TileSet_Hills_NotEditable_172.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_173.asset
+|   |   |   |   TileSet_Hills_NotEditable_173.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_174.asset
+|   |   |   |   TileSet_Hills_NotEditable_174.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_175.asset
+|   |   |   |   TileSet_Hills_NotEditable_175.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_176.asset
+|   |   |   |   TileSet_Hills_NotEditable_176.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_177.asset
+|   |   |   |   TileSet_Hills_NotEditable_177.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_178.asset
+|   |   |   |   TileSet_Hills_NotEditable_178.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_179.asset
+|   |   |   |   TileSet_Hills_NotEditable_179.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_18.asset
+|   |   |   |   TileSet_Hills_NotEditable_18.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_180.asset
+|   |   |   |   TileSet_Hills_NotEditable_180.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_181.asset
+|   |   |   |   TileSet_Hills_NotEditable_181.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_182.asset
+|   |   |   |   TileSet_Hills_NotEditable_182.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_183.asset
+|   |   |   |   TileSet_Hills_NotEditable_183.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_184.asset
+|   |   |   |   TileSet_Hills_NotEditable_184.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_185.asset
+|   |   |   |   TileSet_Hills_NotEditable_185.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_186.asset
+|   |   |   |   TileSet_Hills_NotEditable_186.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_187.asset
+|   |   |   |   TileSet_Hills_NotEditable_187.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_188.asset
+|   |   |   |   TileSet_Hills_NotEditable_188.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_189.asset
+|   |   |   |   TileSet_Hills_NotEditable_189.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_19.asset
+|   |   |   |   TileSet_Hills_NotEditable_19.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_190.asset
+|   |   |   |   TileSet_Hills_NotEditable_190.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_191.asset
+|   |   |   |   TileSet_Hills_NotEditable_191.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_192.asset
+|   |   |   |   TileSet_Hills_NotEditable_192.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_193.asset
+|   |   |   |   TileSet_Hills_NotEditable_193.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_194.asset
+|   |   |   |   TileSet_Hills_NotEditable_194.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_195.asset
+|   |   |   |   TileSet_Hills_NotEditable_195.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_196.asset
+|   |   |   |   TileSet_Hills_NotEditable_196.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_197.asset
+|   |   |   |   TileSet_Hills_NotEditable_197.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_198.asset
+|   |   |   |   TileSet_Hills_NotEditable_198.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_199.asset
+|   |   |   |   TileSet_Hills_NotEditable_199.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_2.asset
+|   |   |   |   TileSet_Hills_NotEditable_2.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_20.asset
+|   |   |   |   TileSet_Hills_NotEditable_20.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_200.asset
+|   |   |   |   TileSet_Hills_NotEditable_200.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_201.asset
+|   |   |   |   TileSet_Hills_NotEditable_201.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_202.asset
+|   |   |   |   TileSet_Hills_NotEditable_202.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_203.asset
+|   |   |   |   TileSet_Hills_NotEditable_203.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_204.asset
+|   |   |   |   TileSet_Hills_NotEditable_204.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_205.asset
+|   |   |   |   TileSet_Hills_NotEditable_205.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_206.asset
+|   |   |   |   TileSet_Hills_NotEditable_206.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_207.asset
+|   |   |   |   TileSet_Hills_NotEditable_207.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_208.asset
+|   |   |   |   TileSet_Hills_NotEditable_208.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_209.asset
+|   |   |   |   TileSet_Hills_NotEditable_209.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_21.asset
+|   |   |   |   TileSet_Hills_NotEditable_21.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_210.asset
+|   |   |   |   TileSet_Hills_NotEditable_210.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_211.asset
+|   |   |   |   TileSet_Hills_NotEditable_211.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_212.asset
+|   |   |   |   TileSet_Hills_NotEditable_212.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_213.asset
+|   |   |   |   TileSet_Hills_NotEditable_213.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_214.asset
+|   |   |   |   TileSet_Hills_NotEditable_214.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_215.asset
+|   |   |   |   TileSet_Hills_NotEditable_215.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_22.asset
+|   |   |   |   TileSet_Hills_NotEditable_22.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_23.asset
+|   |   |   |   TileSet_Hills_NotEditable_23.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_24.asset
+|   |   |   |   TileSet_Hills_NotEditable_24.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_25.asset
+|   |   |   |   TileSet_Hills_NotEditable_25.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_26.asset
+|   |   |   |   TileSet_Hills_NotEditable_26.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_27.asset
+|   |   |   |   TileSet_Hills_NotEditable_27.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_28.asset
+|   |   |   |   TileSet_Hills_NotEditable_28.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_29.asset
+|   |   |   |   TileSet_Hills_NotEditable_29.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_3.asset
+|   |   |   |   TileSet_Hills_NotEditable_3.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_30.asset
+|   |   |   |   TileSet_Hills_NotEditable_30.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_31.asset
+|   |   |   |   TileSet_Hills_NotEditable_31.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_32.asset
+|   |   |   |   TileSet_Hills_NotEditable_32.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_33.asset
+|   |   |   |   TileSet_Hills_NotEditable_33.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_34.asset
+|   |   |   |   TileSet_Hills_NotEditable_34.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_35.asset
+|   |   |   |   TileSet_Hills_NotEditable_35.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_36.asset
+|   |   |   |   TileSet_Hills_NotEditable_36.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_37.asset
+|   |   |   |   TileSet_Hills_NotEditable_37.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_38.asset
+|   |   |   |   TileSet_Hills_NotEditable_38.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_39.asset
+|   |   |   |   TileSet_Hills_NotEditable_39.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_4.asset
+|   |   |   |   TileSet_Hills_NotEditable_4.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_40.asset
+|   |   |   |   TileSet_Hills_NotEditable_40.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_41.asset
+|   |   |   |   TileSet_Hills_NotEditable_41.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_42.asset
+|   |   |   |   TileSet_Hills_NotEditable_42.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_43.asset
+|   |   |   |   TileSet_Hills_NotEditable_43.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_44.asset
+|   |   |   |   TileSet_Hills_NotEditable_44.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_45.asset
+|   |   |   |   TileSet_Hills_NotEditable_45.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_46.asset
+|   |   |   |   TileSet_Hills_NotEditable_46.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_47.asset
+|   |   |   |   TileSet_Hills_NotEditable_47.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_48.asset
+|   |   |   |   TileSet_Hills_NotEditable_48.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_49.asset
+|   |   |   |   TileSet_Hills_NotEditable_49.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_5.asset
+|   |   |   |   TileSet_Hills_NotEditable_5.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_50.asset
+|   |   |   |   TileSet_Hills_NotEditable_50.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_51.asset
+|   |   |   |   TileSet_Hills_NotEditable_51.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_52.asset
+|   |   |   |   TileSet_Hills_NotEditable_52.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_53.asset
+|   |   |   |   TileSet_Hills_NotEditable_53.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_54.asset
+|   |   |   |   TileSet_Hills_NotEditable_54.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_55.asset
+|   |   |   |   TileSet_Hills_NotEditable_55.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_56.asset
+|   |   |   |   TileSet_Hills_NotEditable_56.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_57.asset
+|   |   |   |   TileSet_Hills_NotEditable_57.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_58.asset
+|   |   |   |   TileSet_Hills_NotEditable_58.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_59.asset
+|   |   |   |   TileSet_Hills_NotEditable_59.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_6.asset
+|   |   |   |   TileSet_Hills_NotEditable_6.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_60.asset
+|   |   |   |   TileSet_Hills_NotEditable_60.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_61.asset
+|   |   |   |   TileSet_Hills_NotEditable_61.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_62.asset
+|   |   |   |   TileSet_Hills_NotEditable_62.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_63.asset
+|   |   |   |   TileSet_Hills_NotEditable_63.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_64.asset
+|   |   |   |   TileSet_Hills_NotEditable_64.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_65.asset
+|   |   |   |   TileSet_Hills_NotEditable_65.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_66.asset
+|   |   |   |   TileSet_Hills_NotEditable_66.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_67.asset
+|   |   |   |   TileSet_Hills_NotEditable_67.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_68.asset
+|   |   |   |   TileSet_Hills_NotEditable_68.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_69.asset
+|   |   |   |   TileSet_Hills_NotEditable_69.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_7.asset
+|   |   |   |   TileSet_Hills_NotEditable_7.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_70.asset
+|   |   |   |   TileSet_Hills_NotEditable_70.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_71.asset
+|   |   |   |   TileSet_Hills_NotEditable_71.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_72.asset
+|   |   |   |   TileSet_Hills_NotEditable_72.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_73.asset
+|   |   |   |   TileSet_Hills_NotEditable_73.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_74.asset
+|   |   |   |   TileSet_Hills_NotEditable_74.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_75.asset
+|   |   |   |   TileSet_Hills_NotEditable_75.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_76.asset
+|   |   |   |   TileSet_Hills_NotEditable_76.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_77.asset
+|   |   |   |   TileSet_Hills_NotEditable_77.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_78.asset
+|   |   |   |   TileSet_Hills_NotEditable_78.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_79.asset
+|   |   |   |   TileSet_Hills_NotEditable_79.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_8.asset
+|   |   |   |   TileSet_Hills_NotEditable_8.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_80.asset
+|   |   |   |   TileSet_Hills_NotEditable_80.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_81.asset
+|   |   |   |   TileSet_Hills_NotEditable_81.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_82.asset
+|   |   |   |   TileSet_Hills_NotEditable_82.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_83.asset
+|   |   |   |   TileSet_Hills_NotEditable_83.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_84.asset
+|   |   |   |   TileSet_Hills_NotEditable_84.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_85.asset
+|   |   |   |   TileSet_Hills_NotEditable_85.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_86.asset
+|   |   |   |   TileSet_Hills_NotEditable_86.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_87.asset
+|   |   |   |   TileSet_Hills_NotEditable_87.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_88.asset
+|   |   |   |   TileSet_Hills_NotEditable_88.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_89.asset
+|   |   |   |   TileSet_Hills_NotEditable_89.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_9.asset
+|   |   |   |   TileSet_Hills_NotEditable_9.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_90.asset
+|   |   |   |   TileSet_Hills_NotEditable_90.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_91.asset
+|   |   |   |   TileSet_Hills_NotEditable_91.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_92.asset
+|   |   |   |   TileSet_Hills_NotEditable_92.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_93.asset
+|   |   |   |   TileSet_Hills_NotEditable_93.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_94.asset
+|   |   |   |   TileSet_Hills_NotEditable_94.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_95.asset
+|   |   |   |   TileSet_Hills_NotEditable_95.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_96.asset
+|   |   |   |   TileSet_Hills_NotEditable_96.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_97.asset
+|   |   |   |   TileSet_Hills_NotEditable_97.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_98.asset
+|   |   |   |   TileSet_Hills_NotEditable_98.asset.meta
+|   |   |   |   TileSet_Hills_NotEditable_99.asset
+|   |   |   |   TileSet_Hills_NotEditable_99.asset.meta
+|   |   |   |   WaterSplashPrefab.prefab
+|   |   |   |   WaterSplashPrefab.prefab.meta
+|   |   |   |   
+|   |   |   \---Materials
+|   |   |           ForwardDirtTrans.mat
+|   |   |           ForwardDirtTrans.mat.meta
+|   |   |           Group 44 Merged.mat
+|   |   |           Group 44 Merged.mat.meta
+|   |   |           house Merged.mat
+|   |   |           house Merged.mat.meta
+|   |   |           staticcavesurface 1.mat
+|   |   |           staticcavesurface 1.mat.meta
+|   |   |           
+|   |   \---House
+|   |       |   armchair Merged.PNG
+|   |       |   armchair Merged.PNG.meta
+|   |       |   blanket Merged.PNG
+|   |       |   blanket Merged.PNG.meta
+|   |       |   books Merged.PNG
+|   |       |   books Merged.PNG.meta
+|   |       |   chandelier Merged.PNG
+|   |       |   chandelier Merged.PNG.meta
+|   |       |   clock Merged.PNG
+|   |       |   clock Merged.PNG.meta
+|   |       |   decorcleaning Merged.PNG
+|   |       |   decorcleaning Merged.PNG.meta
+|   |       |   dog bed fix Merged.PNG
+|   |       |   dog bed fix Merged.PNG.meta
+|   |       |   dogleash Merged.PNG
+|   |       |   dogleash Merged.PNG.meta
+|   |       |   door Merged.PNG
+|   |       |   door Merged.PNG.meta
+|   |       |   drink Merged.PNG
+|   |       |   drink Merged.PNG.meta
+|   |       |   familypic Merged.PNG
+|   |       |   familypic Merged.PNG.meta
+|   |       |   flowervase Merged.PNG
+|   |       |   flowervase Merged.PNG.meta
+|   |       |   food fix Merged.PNG
+|   |       |   food fix Merged.PNG.meta
+|   |       |   House.prefab
+|   |       |   House.prefab.meta
+|   |       |   Materials.meta
+|   |       |   sofaaaafix Merged.PNG
+|   |       |   sofaaaafix Merged.PNG.meta
+|   |       |   TileSet_House.png
+|   |       |   TileSet_House.png.meta
+|   |       |   TileSet_House_0.asset
+|   |       |   TileSet_House_0.asset.meta
+|   |       |   TileSet_House_1.asset
+|   |       |   TileSet_House_1.asset.meta
+|   |       |   TileSet_House_10.asset
+|   |       |   TileSet_House_10.asset.meta
+|   |       |   TileSet_House_11.asset
+|   |       |   TileSet_House_11.asset.meta
+|   |       |   TileSet_House_12.asset
+|   |       |   TileSet_House_12.asset.meta
+|   |       |   TileSet_House_13.asset
+|   |       |   TileSet_House_13.asset.meta
+|   |       |   TileSet_House_14.asset
+|   |       |   TileSet_House_14.asset.meta
+|   |       |   TileSet_House_15.asset
+|   |       |   TileSet_House_15.asset.meta
+|   |       |   TileSet_House_16.asset
+|   |       |   TileSet_House_16.asset.meta
+|   |       |   TileSet_House_17.asset
+|   |       |   TileSet_House_17.asset.meta
+|   |       |   TileSet_House_18.asset
+|   |       |   TileSet_House_18.asset.meta
+|   |       |   TileSet_House_19.asset
+|   |       |   TileSet_House_19.asset.meta
+|   |       |   TileSet_House_2.asset
+|   |       |   TileSet_House_2.asset.meta
+|   |       |   TileSet_House_20.asset
+|   |       |   TileSet_House_20.asset.meta
+|   |       |   TileSet_House_21.asset
+|   |       |   TileSet_House_21.asset.meta
+|   |       |   TileSet_House_22.asset
+|   |       |   TileSet_House_22.asset.meta
+|   |       |   TileSet_House_23.asset
+|   |       |   TileSet_House_23.asset.meta
+|   |       |   TileSet_House_24.asset
+|   |       |   TileSet_House_24.asset.meta
+|   |       |   TileSet_House_25.asset
+|   |       |   TileSet_House_25.asset.meta
+|   |       |   TileSet_House_26.asset
+|   |       |   TileSet_House_26.asset.meta
+|   |       |   TileSet_House_27.asset
+|   |       |   TileSet_House_27.asset.meta
+|   |       |   TileSet_House_28.asset
+|   |       |   TileSet_House_28.asset.meta
+|   |       |   TileSet_House_29.asset
+|   |       |   TileSet_House_29.asset.meta
+|   |       |   TileSet_House_3.asset
+|   |       |   TileSet_House_3.asset.meta
+|   |       |   TileSet_House_30.asset
+|   |       |   TileSet_House_30.asset.meta
+|   |       |   TileSet_House_31.asset
+|   |       |   TileSet_House_31.asset.meta
+|   |       |   TileSet_House_32.asset
+|   |       |   TileSet_House_32.asset.meta
+|   |       |   TileSet_House_33.asset
+|   |       |   TileSet_House_33.asset.meta
+|   |       |   TileSet_House_34.asset
+|   |       |   TileSet_House_34.asset.meta
+|   |       |   TileSet_House_35.asset
+|   |       |   TileSet_House_35.asset.meta
+|   |       |   TileSet_House_36.asset
+|   |       |   TileSet_House_36.asset.meta
+|   |       |   TileSet_House_37.asset
+|   |       |   TileSet_House_37.asset.meta
+|   |       |   TileSet_House_38.asset
+|   |       |   TileSet_House_38.asset.meta
+|   |       |   TileSet_House_39.asset
+|   |       |   TileSet_House_39.asset.meta
+|   |       |   TileSet_House_4.asset
+|   |       |   TileSet_House_4.asset.meta
+|   |       |   TileSet_House_40.asset
+|   |       |   TileSet_House_40.asset.meta
+|   |       |   TileSet_House_41.asset
+|   |       |   TileSet_House_41.asset.meta
+|   |       |   TileSet_House_42.asset
+|   |       |   TileSet_House_42.asset.meta
+|   |       |   TileSet_House_43.asset
+|   |       |   TileSet_House_43.asset.meta
+|   |       |   TileSet_House_44.asset
+|   |       |   TileSet_House_44.asset.meta
+|   |       |   TileSet_House_45.asset
+|   |       |   TileSet_House_45.asset.meta
+|   |       |   TileSet_House_46.asset
+|   |       |   TileSet_House_46.asset.meta
+|   |       |   TileSet_House_47.asset
+|   |       |   TileSet_House_47.asset.meta
+|   |       |   TileSet_House_48.asset
+|   |       |   TileSet_House_48.asset.meta
+|   |       |   TileSet_House_49.asset
+|   |       |   TileSet_House_49.asset.meta
+|   |       |   TileSet_House_5.asset
+|   |       |   TileSet_House_5.asset.meta
+|   |       |   TileSet_House_50.asset
+|   |       |   TileSet_House_50.asset.meta
+|   |       |   TileSet_House_51.asset
+|   |       |   TileSet_House_51.asset.meta
+|   |       |   TileSet_House_52.asset
+|   |       |   TileSet_House_52.asset.meta
+|   |       |   TileSet_House_53.asset
+|   |       |   TileSet_House_53.asset.meta
+|   |       |   TileSet_House_54.asset
+|   |       |   TileSet_House_54.asset.meta
+|   |       |   TileSet_House_55.asset
+|   |       |   TileSet_House_55.asset.meta
+|   |       |   TileSet_House_6.asset
+|   |       |   TileSet_House_6.asset.meta
+|   |       |   TileSet_House_7.asset
+|   |       |   TileSet_House_7.asset.meta
+|   |       |   TileSet_House_8.asset
+|   |       |   TileSet_House_8.asset.meta
+|   |       |   TileSet_House_9.asset
+|   |       |   TileSet_House_9.asset.meta
+|   |       |   washing_machines Merged.PNG
+|   |       |   washing_machines Merged.PNG.meta
+|   |       |   
+|   |       \---Materials
+|   |               books Merged.mat
+|   |               books Merged.mat.meta
+|   |               drink Merged.mat
+|   |               drink Merged.mat.meta
+|   |               
+|   \---UIAndButtons
+|       |   bagofbiscoit.PNG
+|       |   bagofbiscoit.PNG.meta
+|       |   heart.PNG
+|       |   heart.PNG.meta
+|       |   heart_dead.PNG
+|       |   heart_dead.PNG.meta
+|       |   hunger.PNG
+|       |   hunger.PNG.meta
+|       |   InteractPopUp.png
+|       |   InteractPopUp.png.meta
+|       |   InteractPopUpEat.png
+|       |   InteractPopUpEat.png.meta
+|       |   InteractPopUpSniff.png
+|       |   InteractPopUpSniff.png.meta
+|       |   Materials.meta
+|       |   
+|       \---Materials
+|               InteractPopUpEat.mat
+|               InteractPopUpEat.mat.meta
+|               
++---Audio
++---Prefabs
+|       Biscuit.prefab
+|       Biscuit.prefab.meta
+|       Bush.prefab
+|       Bush.prefab.meta
+|       Checkpoint.prefab
+|       Checkpoint.prefab.meta
+|       DustSpeckles.prefab
+|       DustSpeckles.prefab.meta
+|       Fence.prefab
+|       Fence.prefab.meta
+|       Fish.prefab
+|       Fish.prefab.meta
+|       Grass.prefab
+|       Grass.prefab.meta
+|       Grid.prefab
+|       Grid.prefab.meta
+|       InteractPopUp.prefab
+|       InteractPopUp.prefab.meta
+|       Ladder.prefab
+|       Ladder.prefab.meta
+|       MainHUD.prefab
+|       MainHUD.prefab.meta
+|       Mariana.prefab
+|       Mariana.prefab.meta
+|       Molehole.prefab
+|       Molehole.prefab.meta
+|       Mushroom.prefab
+|       Mushroom.prefab.meta
+|       Mushrooms.prefab
+|       Mushrooms.prefab.meta
+|       PlatformNormal.prefab
+|       PlatformNormal.prefab.meta
+|       Platform_Breaking.prefab
+|       Platform_Breaking.prefab.meta
+|       Poppy.prefab
+|       Poppy.prefab.meta
+|       Rock.prefab
+|       Rock.prefab.meta
+|       SeaAlgae.prefab
+|       SeaAlgae.prefab.meta
+|       SeaGrass.prefab
+|       SeaGrass.prefab.meta
+|       seagull_spritable.prefab
+|       seagull_spritable.prefab.meta
+|       Tree.prefab
+|       Tree.prefab.meta
+|       TreeTrunk.prefab
+|       TreeTrunk.prefab.meta
+|       WaterMesh.prefab
+|       WaterMesh.prefab.meta
+|       
++---Scenes
+|   |   Caves.meta
+|   |   Clouds.meta
+|   |   Dog_House.unity
+|   |   Dog_House.unity.meta
+|   |   Hills.meta
+|   |   House.meta
+|   |   House_Profiles.meta
+|   |   MainMenu.unity
+|   |   MainMenu.unity.meta
+|   |   SampleScene.unity
+|   |   SampleScene.unity.meta
+|   |   WaterTest.unity
+|   |   WaterTest.unity.meta
+|   |   
+|   +---Caves
+|   |       First_Caves.unity
+|   |       First_Caves.unity.meta
+|   |       Last_Caves.unity
+|   |       Last_Caves.unity.meta
+|   |       Middle_Caves.unity
+|   |       Middle_Caves.unity.meta
+|   |       
+|   +---Clouds
+|   |       Clouds.unity
+|   |       Clouds.unity.meta
+|   |       
+|   +---Hills
+|   |       Hills.unity
+|   |       Hills.unity.meta
+|   |       
+|   +---House
+|   |       Global Volume Profile.asset
+|   |       Global Volume Profile.asset.meta
+|   |       House.unity
+|   |       House.unity.meta
+|   |       
+|   \---House_Profiles
+|           Blur_Camera Profile.asset
+|           Blur_Camera Profile.asset.meta
+|           
++---Scripts
+|   |   Enemies.meta
+|   |   General.meta
+|   |   Hills.meta
+|   |   House.meta
+|   |   Water.meta
+|   |   
+|   +---Enemies
+|   |       SeagullEnemy.cs
+|   |       SeagullEnemy.cs.meta
+|   |       SeagullSpawner.cs
+|   |       SeagullSpawner.cs.meta
+|   |       
+|   +---General
+|   |       BribeItem.cs
+|   |       BribeItem.cs.meta
+|   |       ExitInteraction.cs
+|   |       ExitInteraction.cs.meta
+|   |       GameManager.cs
+|   |       GameManager.cs.meta
+|   |       ParallaxController.cs
+|   |       ParallaxController.cs.meta
+|   |       Player.cs
+|   |       Player.cs.meta
+|   |       
+|   +---Hills
+|   |       Biscuit.cs
+|   |       Biscuit.cs.meta
+|   |       BridgePhysics.cs
+|   |       BridgePhysics.cs.meta
+|   |       CheckpointInteraction.cs
+|   |       CheckpointInteraction.cs.meta
+|   |       FallingPlatform.cs
+|   |       FallingPlatform.cs.meta
+|   |       FoliageOcclusion.cs
+|   |       FoliageOcclusion.cs.meta
+|   |       MoleHoleInteraction.cs
+|   |       MoleHoleInteraction.cs.meta
+|   |       
+|   +---House
+|   |       DoorTrigger.cs
+|   |       DoorTrigger.cs.meta
+|   |       FoodBowl.cs
+|   |       FoodBowl.cs.meta
+|   |       Interactable.cs
+|   |       Interactable.cs.meta
+|   |       Mariana'sProject.yarnproject
+|   |       Mariana'sProject.yarnproject.meta
+|   |       MarianaDialogue.yarn
+|   |       MarianaDialogue.yarn.meta
+|   |       PictureInteraction.cs
+|   |       PictureInteraction.cs.meta
+|   |       SofaInteraction.cs
+|   |       SofaInteraction.cs.meta
+|   |       StrangeLiquidInteraction.cs
+|   |       StrangeLiquidInteraction.cs.meta
+|   |       UIManager.cs
+|   |       UIManager.cs.meta
+|   |       
+|   \---Water
+|           FishInteraction.cs
+|           FishInteraction.cs.meta
+|           FishSpawner.cs
+|           FishSpawner.cs.meta
+|           InteractableWater.cs
+|           InteractableWater.cs.meta
+|           WaterTriggerHandler.cs
+|           WaterTriggerHandler.cs.meta
+|           
++---Settings
+|   |   Lit2DSceneTemplate.scenetemplate
+|   |   Lit2DSceneTemplate.scenetemplate.meta
+|   |   Renderer2D.asset
+|   |   Renderer2D.asset.meta
+|   |   Scenes.meta
+|   |   UniversalRP.asset
+|   |   UniversalRP.asset.meta
+|   |   
+|   \---Scenes
+|           URP2DSceneTemplate.unity
+|           URP2DSceneTemplate.unity.meta
+|           
++---Shaders
+|   |   Water.meta
+|   |   
+|   \---Water
+|           Water.shadergraph
+|           Water.shadergraph.meta
+|           
++---TextMesh Pro
+|   |   Examples & Extras.meta
+|   |   Fonts.meta
+|   |   Resources.meta
+|   |   Shaders.meta
+|   |   Sprites.meta
+|   |   
+|   +---Examples & Extras
+|   |   |   Fonts.meta
+|   |   |   Materials.meta
+|   |   |   Prefabs.meta
+|   |   |   Resources.meta
+|   |   |   Scenes.meta
+|   |   |   Scripts.meta
+|   |   |   Sprites.meta
+|   |   |   Textures.meta
+|   |   |   
+|   |   +---Fonts
+|   |   |       Anton OFL.txt
+|   |   |       Anton OFL.txt.meta
+|   |   |       Anton.ttf
+|   |   |       Anton.ttf.meta
+|   |   |       Bangers - OFL.txt
+|   |   |       Bangers - OFL.txt.meta
+|   |   |       Bangers.ttf
+|   |   |       Bangers.ttf.meta
+|   |   |       Electronic Highway Sign.TTF
+|   |   |       Electronic Highway Sign.TTF.meta
+|   |   |       Oswald-Bold - OFL.txt
+|   |   |       Oswald-Bold - OFL.txt.meta
+|   |   |       Oswald-Bold.ttf
+|   |   |       Oswald-Bold.ttf.meta
+|   |   |       Roboto-Bold - AFL.txt
+|   |   |       Roboto-Bold - AFL.txt.meta
+|   |   |       Roboto-Bold - License.txt
+|   |   |       Roboto-Bold - License.txt.meta
+|   |   |       Roboto-Bold.ttf
+|   |   |       Roboto-Bold.ttf.meta
+|   |   |       Unity - OFL.txt
+|   |   |       Unity - OFL.txt.meta
+|   |   |       Unity.ttf
+|   |   |       Unity.ttf.meta
+|   |   |       
+|   |   +---Materials
+|   |   |       Crate - Surface Shader Scene.mat
+|   |   |       Crate - Surface Shader Scene.mat.meta
+|   |   |       Crate - URP.mat
+|   |   |       Crate - URP.mat.meta
+|   |   |       Ground - Logo Scene.mat
+|   |   |       Ground - Logo Scene.mat.meta
+|   |   |       Ground - Surface Shader Scene.mat
+|   |   |       Ground - Surface Shader Scene.mat.meta
+|   |   |       Ground - URP.mat
+|   |   |       Ground - URP.mat.meta
+|   |   |       Small Crate_diffuse.mat
+|   |   |       Small Crate_diffuse.mat.meta
+|   |   |       
+|   |   +---Prefabs
+|   |   |       Text Popup.prefab
+|   |   |       Text Popup.prefab.meta
+|   |   |       TextMeshPro - Prefab 1.prefab
+|   |   |       TextMeshPro - Prefab 1.prefab.meta
+|   |   |       TextMeshPro - Prefab 2.prefab
+|   |   |       TextMeshPro - Prefab 2.prefab.meta
+|   |   |       
+|   |   +---Resources
+|   |   |   |   Color Gradient Presets.meta
+|   |   |   |   Fonts & Materials.meta
+|   |   |   |   Sprite Assets.meta
+|   |   |   |   
+|   |   |   +---Color Gradient Presets
+|   |   |   |       Blue to Purple - Vertical.asset
+|   |   |   |       Blue to Purple - Vertical.asset.meta
+|   |   |   |       Dark to Light Green - Vertical.asset
+|   |   |   |       Dark to Light Green - Vertical.asset.meta
+|   |   |   |       Light to Dark Green - Vertical.asset
+|   |   |   |       Light to Dark Green - Vertical.asset.meta
+|   |   |   |       Yellow to Orange - Vertical.asset
+|   |   |   |       Yellow to Orange - Vertical.asset.meta
+|   |   |   |       
+|   |   |   +---Fonts & Materials
+|   |   |   |       Anton SDF - Drop Shadow.mat
+|   |   |   |       Anton SDF - Drop Shadow.mat.meta
+|   |   |   |       Anton SDF - Outline.mat
+|   |   |   |       Anton SDF - Outline.mat.meta
+|   |   |   |       Anton SDF - Sunny Days.mat
+|   |   |   |       Anton SDF - Sunny Days.mat.meta
+|   |   |   |       Anton SDF.asset
+|   |   |   |       Anton SDF.asset.meta
+|   |   |   |       Bangers SDF - Drop Shadow - 2 Pass.mat
+|   |   |   |       Bangers SDF - Drop Shadow - 2 Pass.mat.meta
+|   |   |   |       Bangers SDF - Drop Shadow.mat
+|   |   |   |       Bangers SDF - Drop Shadow.mat.meta
+|   |   |   |       Bangers SDF - Outline.mat
+|   |   |   |       Bangers SDF - Outline.mat.meta
+|   |   |   |       Bangers SDF Glow.mat
+|   |   |   |       Bangers SDF Glow.mat.meta
+|   |   |   |       Bangers SDF Logo - URP.mat
+|   |   |   |       Bangers SDF Logo - URP.mat.meta
+|   |   |   |       Bangers SDF Logo.mat
+|   |   |   |       Bangers SDF Logo.mat.meta
+|   |   |   |       Bangers SDF.asset
+|   |   |   |       Bangers SDF.asset.meta
+|   |   |   |       Electronic Highway Sign SDF.asset
+|   |   |   |       Electronic Highway Sign SDF.asset.meta
+|   |   |   |       LiberationSans SDF - Metalic Green.mat
+|   |   |   |       LiberationSans SDF - Metalic Green.mat.meta
+|   |   |   |       LiberationSans SDF - Overlay.mat
+|   |   |   |       LiberationSans SDF - Overlay.mat.meta
+|   |   |   |       LiberationSans SDF - Soft Mask.mat
+|   |   |   |       LiberationSans SDF - Soft Mask.mat.meta
+|   |   |   |       Oswald Bold SDF.asset
+|   |   |   |       Oswald Bold SDF.asset.meta
+|   |   |   |       Roboto-Bold SDF - Drop Shadow.mat
+|   |   |   |       Roboto-Bold SDF - Drop Shadow.mat.meta
+|   |   |   |       Roboto-Bold SDF - HDRP Unlit.mat
+|   |   |   |       Roboto-Bold SDF - HDRP Unlit.mat.meta
+|   |   |   |       Roboto-Bold SDF - Surface.mat
+|   |   |   |       Roboto-Bold SDF - Surface.mat.meta
+|   |   |   |       Roboto-Bold SDF - URP.mat
+|   |   |   |       Roboto-Bold SDF - URP.mat.meta
+|   |   |   |       Roboto-Bold SDF.asset
+|   |   |   |       Roboto-Bold SDF.asset.meta
+|   |   |   |       Unity SDF - HDRP LIT - Bloom.mat
+|   |   |   |       Unity SDF - HDRP LIT - Bloom.mat.meta
+|   |   |   |       Unity SDF - HDRP LIT - Outline.mat
+|   |   |   |       Unity SDF - HDRP LIT - Outline.mat.meta
+|   |   |   |       Unity SDF.asset
+|   |   |   |       Unity SDF.asset.meta
+|   |   |   |       
+|   |   |   \---Sprite Assets
+|   |   |           Default Sprite Asset.asset
+|   |   |           Default Sprite Asset.asset.meta
+|   |   |           DropCap Numbers.asset
+|   |   |           DropCap Numbers.asset.meta
+|   |   |           
+|   |   +---Scenes
+|   |   |   |   01-  Single Line TextMesh Pro.unity
+|   |   |   |   01-  Single Line TextMesh Pro.unity.meta
+|   |   |   |   02 - Multi-line TextMesh Pro.unity
+|   |   |   |   02 - Multi-line TextMesh Pro.unity.meta
+|   |   |   |   03 - Line Justification.unity
+|   |   |   |   03 - Line Justification.unity.meta
+|   |   |   |   04 - Word Wrapping.unity
+|   |   |   |   04 - Word Wrapping.unity.meta
+|   |   |   |   05 - Style Tags.unity
+|   |   |   |   05 - Style Tags.unity.meta
+|   |   |   |   06 - Extra Rich Text Examples.unity
+|   |   |   |   06 - Extra Rich Text Examples.unity.meta
+|   |   |   |   07 - Superscript & Subscript Example.unity
+|   |   |   |   07 - Superscript & Subscript Example.unity.meta
+|   |   |   |   08 - Improved Text Alignment.unity
+|   |   |   |   08 - Improved Text Alignment.unity.meta
+|   |   |   |   09 - Margin Tag Example.unity
+|   |   |   |   09 - Margin Tag Example.unity.meta
+|   |   |   |   10 - Bullets & Numbered List Example.unity
+|   |   |   |   10 - Bullets & Numbered List Example.unity.meta
+|   |   |   |   11 - The Style Tag.unity
+|   |   |   |   11 - The Style Tag.unity.meta
+|   |   |   |   12 - Link Example.unity
+|   |   |   |   12 - Link Example.unity.meta
+|   |   |   |   12a - Text Interactions.unity
+|   |   |   |   12a - Text Interactions.unity.meta
+|   |   |   |   13 - Soft Hyphenation.unity
+|   |   |   |   13 - Soft Hyphenation.unity.meta
+|   |   |   |   14 - Multi Font & Sprites.unity
+|   |   |   |   14 - Multi Font & Sprites.unity.meta
+|   |   |   |   15 - Inline Graphics & Sprites.unity
+|   |   |   |   15 - Inline Graphics & Sprites.unity.meta
+|   |   |   |   16 - Linked text overflow mode example.unity
+|   |   |   |   16 - Linked text overflow mode example.unity.meta
+|   |   |   |   17 - Old Computer Terminal.unity
+|   |   |   |   17 - Old Computer Terminal.unity.meta
+|   |   |   |   18 - ScrollRect & Masking & Layout.unity
+|   |   |   |   18 - ScrollRect & Masking & Layout.unity.meta
+|   |   |   |   19 - Masking Texture & Soft Mask.unity
+|   |   |   |   19 - Masking Texture & Soft Mask.unity.meta
+|   |   |   |   20 - Input Field with Scrollbar.unity
+|   |   |   |   20 - Input Field with Scrollbar.unity.meta
+|   |   |   |   21 - Script Example.unity
+|   |   |   |   21 - Script Example.unity.meta
+|   |   |   |   22 - Basic Scripting Example.unity
+|   |   |   |   22 - Basic Scripting Example.unity.meta
+|   |   |   |   23 - Animating Vertex Attributes.unity
+|   |   |   |   23 - Animating Vertex Attributes.unity.meta
+|   |   |   |   24 - Surface Shader Example URP.unity
+|   |   |   |   24 - Surface Shader Example URP.unity.meta
+|   |   |   |   24 - Surface Shader Example.unity
+|   |   |   |   24 - Surface Shader Example.unity.meta
+|   |   |   |   25 - Sunny Days Example.unity
+|   |   |   |   25 - Sunny Days Example.unity.meta
+|   |   |   |   26 - Dropdown Placeholder Example.unity
+|   |   |   |   26 - Dropdown Placeholder Example.unity.meta
+|   |   |   |   27 - Double Pass Shader Example.unity
+|   |   |   |   27 - Double Pass Shader Example.unity.meta
+|   |   |   |   28 - HDRP Shader Example.meta
+|   |   |   |   28 - HDRP Shader Example.unity
+|   |   |   |   28 - HDRP Shader Example.unity.meta
+|   |   |   |   Benchmark (Floating Text).unity
+|   |   |   |   Benchmark (Floating Text).unity.meta
+|   |   |   |   
+|   |   |   \---28 - HDRP Shader Example
+|   |   |           Sky and Fog Volume Profile.asset
+|   |   |           Sky and Fog Volume Profile.asset.meta
+|   |   |           
+|   |   +---Scripts
+|   |   |       Benchmark01.cs
+|   |   |       Benchmark01.cs.meta
+|   |   |       Benchmark01_UGUI.cs
+|   |   |       Benchmark01_UGUI.cs.meta
+|   |   |       Benchmark02.cs
+|   |   |       Benchmark02.cs.meta
+|   |   |       Benchmark03.cs
+|   |   |       Benchmark03.cs.meta
+|   |   |       Benchmark04.cs
+|   |   |       Benchmark04.cs.meta
+|   |   |       CameraController.cs
+|   |   |       CameraController.cs.meta
+|   |   |       ChatController.cs
+|   |   |       ChatController.cs.meta
+|   |   |       DropdownSample.cs
+|   |   |       DropdownSample.cs.meta
+|   |   |       EnvMapAnimator.cs
+|   |   |       EnvMapAnimator.cs.meta
+|   |   |       ObjectSpin.cs
+|   |   |       ObjectSpin.cs.meta
+|   |   |       ShaderPropAnimator.cs
+|   |   |       ShaderPropAnimator.cs.meta
+|   |   |       SimpleScript.cs
+|   |   |       SimpleScript.cs.meta
+|   |   |       SkewTextExample.cs
+|   |   |       SkewTextExample.cs.meta
+|   |   |       TeleType.cs
+|   |   |       TeleType.cs.meta
+|   |   |       TextConsoleSimulator.cs
+|   |   |       TextConsoleSimulator.cs.meta
+|   |   |       TextMeshProFloatingText.cs
+|   |   |       TextMeshProFloatingText.cs.meta
+|   |   |       TextMeshSpawner.cs
+|   |   |       TextMeshSpawner.cs.meta
+|   |   |       TMPro_InstructionOverlay.cs
+|   |   |       TMPro_InstructionOverlay.cs.meta
+|   |   |       TMP_DigitValidator.cs
+|   |   |       TMP_DigitValidator.cs.meta
+|   |   |       TMP_ExampleScript_01.cs
+|   |   |       TMP_ExampleScript_01.cs.meta
+|   |   |       TMP_FrameRateCounter.cs
+|   |   |       TMP_FrameRateCounter.cs.meta
+|   |   |       TMP_PhoneNumberValidator.cs
+|   |   |       TMP_PhoneNumberValidator.cs.meta
+|   |   |       TMP_TextEventCheck.cs
+|   |   |       TMP_TextEventCheck.cs.meta
+|   |   |       TMP_TextEventHandler.cs
+|   |   |       TMP_TextEventHandler.cs.meta
+|   |   |       TMP_TextInfoDebugTool.cs
+|   |   |       TMP_TextInfoDebugTool.cs.meta
+|   |   |       TMP_TextSelector_A.cs
+|   |   |       TMP_TextSelector_A.cs.meta
+|   |   |       TMP_TextSelector_B.cs
+|   |   |       TMP_TextSelector_B.cs.meta
+|   |   |       TMP_UiFrameRateCounter.cs
+|   |   |       TMP_UiFrameRateCounter.cs.meta
+|   |   |       VertexColorCycler.cs
+|   |   |       VertexColorCycler.cs.meta
+|   |   |       VertexJitter.cs
+|   |   |       VertexJitter.cs.meta
+|   |   |       VertexShakeA.cs
+|   |   |       VertexShakeA.cs.meta
+|   |   |       VertexShakeB.cs
+|   |   |       VertexShakeB.cs.meta
+|   |   |       VertexZoom.cs
+|   |   |       VertexZoom.cs.meta
+|   |   |       WarpTextExample.cs
+|   |   |       WarpTextExample.cs.meta
+|   |   |       
+|   |   +---Sprites
+|   |   |       Default Sprites.png
+|   |   |       Default Sprites.png.meta
+|   |   |       DropCap Numbers.psd
+|   |   |       DropCap Numbers.psd.meta
+|   |   |       
+|   |   \---Textures
+|   |           Brushed Metal 3.jpg
+|   |           Brushed Metal 3.jpg.meta
+|   |           Floor Cement.jpg
+|   |           Floor Cement.jpg.meta
+|   |           Floor Tiles 1 - diffuse.jpg
+|   |           Floor Tiles 1 - diffuse.jpg.meta
+|   |           Fruit Jelly (B&W).jpg
+|   |           Fruit Jelly (B&W).jpg.meta
+|   |           Gradient Diagonal (Color).jpg
+|   |           Gradient Diagonal (Color).jpg.meta
+|   |           Gradient Horizontal (Color).jpg
+|   |           Gradient Horizontal (Color).jpg.meta
+|   |           Gradient Vertical (Color).jpg
+|   |           Gradient Vertical (Color).jpg.meta
+|   |           Mask Zig-n-Zag.psd
+|   |           Mask Zig-n-Zag.psd.meta
+|   |           Small Crate_diffuse.jpg
+|   |           Small Crate_diffuse.jpg.meta
+|   |           Small Crate_normal.jpg
+|   |           Small Crate_normal.jpg.meta
+|   |           Sunny Days - Seamless.jpg
+|   |           Sunny Days - Seamless.jpg.meta
+|   |           Text Overflow - Linked Text Image 1.png
+|   |           Text Overflow - Linked Text Image 1.png.meta
+|   |           Text Overflow - Linked Text UI Screenshot.png
+|   |           Text Overflow - Linked Text UI Screenshot.png.meta
+|   |           Wipe Pattern - Circle.psd
+|   |           Wipe Pattern - Circle.psd.meta
+|   |           Wipe Pattern - Diagonal.psd
+|   |           Wipe Pattern - Diagonal.psd.meta
+|   |           Wipe Pattern - Radial Double.psd
+|   |           Wipe Pattern - Radial Double.psd.meta
+|   |           Wipe Pattern - Radial Quad.psd
+|   |           Wipe Pattern - Radial Quad.psd.meta
+|   |           
+|   +---Fonts
+|   |       LiberationSans - OFL.txt
+|   |       LiberationSans - OFL.txt.meta
+|   |       LiberationSans.ttf
+|   |       LiberationSans.ttf.meta
+|   |       
+|   +---Resources
+|   |   |   Fonts & Materials.meta
+|   |   |   LineBreaking Following Characters.txt
+|   |   |   LineBreaking Following Characters.txt.meta
+|   |   |   LineBreaking Leading Characters.txt
+|   |   |   LineBreaking Leading Characters.txt.meta
+|   |   |   Sprite Assets.meta
+|   |   |   Style Sheets.meta
+|   |   |   TMP Settings.asset
+|   |   |   TMP Settings.asset.meta
+|   |   |   
+|   |   +---Fonts & Materials
+|   |   |       EASTMARK SDF.asset
+|   |   |       EASTMARK SDF.asset.meta
+|   |   |       EASTMARK.TTF
+|   |   |       EASTMARK.TTF.meta
+|   |   |       LiberationSans SDF - Drop Shadow.mat
+|   |   |       LiberationSans SDF - Drop Shadow.mat.meta
+|   |   |       LiberationSans SDF - Fallback.asset
+|   |   |       LiberationSans SDF - Fallback.asset.meta
+|   |   |       LiberationSans SDF - Outline.mat
+|   |   |       LiberationSans SDF - Outline.mat.meta
+|   |   |       LiberationSans SDF.asset
+|   |   |       LiberationSans SDF.asset.meta
+|   |   |       
+|   |   +---Sprite Assets
+|   |   |       EmojiOne.asset
+|   |   |       EmojiOne.asset.meta
+|   |   |       
+|   |   \---Style Sheets
+|   |           Default Style Sheet.asset
+|   |           Default Style Sheet.asset.meta
+|   |           
+|   +---Shaders
+|   |       SDFFunctions.hlsl
+|   |       SDFFunctions.hlsl.meta
+|   |       TMPro.cginc
+|   |       TMPro.cginc.meta
+|   |       TMPro_Mobile.cginc
+|   |       TMPro_Mobile.cginc.meta
+|   |       TMPro_Properties.cginc
+|   |       TMPro_Properties.cginc.meta
+|   |       TMPro_Surface.cginc
+|   |       TMPro_Surface.cginc.meta
+|   |       TMP_Bitmap-Custom-Atlas.shader
+|   |       TMP_Bitmap-Custom-Atlas.shader.meta
+|   |       TMP_Bitmap-Mobile.shader
+|   |       TMP_Bitmap-Mobile.shader.meta
+|   |       TMP_Bitmap.shader
+|   |       TMP_Bitmap.shader.meta
+|   |       TMP_SDF Overlay.shader
+|   |       TMP_SDF Overlay.shader.meta
+|   |       TMP_SDF SSD.shader
+|   |       TMP_SDF SSD.shader.meta
+|   |       TMP_SDF-HDRP LIT.shadergraph
+|   |       TMP_SDF-HDRP LIT.shadergraph.meta
+|   |       TMP_SDF-HDRP UNLIT.shadergraph
+|   |       TMP_SDF-HDRP UNLIT.shadergraph.meta
+|   |       TMP_SDF-Mobile Masking.shader
+|   |       TMP_SDF-Mobile Masking.shader.meta
+|   |       TMP_SDF-Mobile Overlay.shader
+|   |       TMP_SDF-Mobile Overlay.shader.meta
+|   |       TMP_SDF-Mobile SSD.shader
+|   |       TMP_SDF-Mobile SSD.shader.meta
+|   |       TMP_SDF-Mobile-2-Pass.shader
+|   |       TMP_SDF-Mobile-2-Pass.shader.meta
+|   |       TMP_SDF-Mobile.shader
+|   |       TMP_SDF-Mobile.shader.meta
+|   |       TMP_SDF-Surface-Mobile.shader
+|   |       TMP_SDF-Surface-Mobile.shader.meta
+|   |       TMP_SDF-Surface.shader
+|   |       TMP_SDF-Surface.shader.meta
+|   |       TMP_SDF-URP Lit.shadergraph
+|   |       TMP_SDF-URP Lit.shadergraph.meta
+|   |       TMP_SDF-URP Unlit.shadergraph
+|   |       TMP_SDF-URP Unlit.shadergraph.meta
+|   |       TMP_SDF.shader
+|   |       TMP_SDF.shader.meta
+|   |       TMP_Sprite.shader
+|   |       TMP_Sprite.shader.meta
+|   |       
+|   \---Sprites
+|           EmojiOne Attribution.txt
+|           EmojiOne Attribution.txt.meta
+|           EmojiOne.json
+|           EmojiOne.json.meta
+|           EmojiOne.png
+|           EmojiOne.png.meta
+|           
++---Unity.VisualScripting.Generated
+|   |   VisualScripting.Flow.meta
+|   |   
+|   \---VisualScripting.Flow
+|           UnitOptions.db
+|           UnitOptions.db.meta
+|           
+\---_Recovery
+        0.unity
+        0.unity.meta
+        
